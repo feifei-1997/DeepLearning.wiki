@@ -5,6 +5,8 @@
 ### 1.2几个常用的激活函数
 > 1.1.1 Relu函数
 ![image](https://github.com/feifei-1997/NN/blob/master/relu.png)
+> 1.1.2 Sigmoid函数
+![image](https://github.com/feifei-1997/NN/blob/master/relu.png)
 ## 2.参数初始化
 ## 3.反向传播过程
 ## 4.正则化
