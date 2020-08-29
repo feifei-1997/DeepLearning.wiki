@@ -52,6 +52,11 @@ L2正则化就是在代价函数后面加上一个正则项
    
 - Logistic regression
    
+![逻辑回归函数中加入正则化](https://github.com/feifei-1997/NN/blob/master/cost1.png)
+   
+- Neunal network
+   
+     
 
    
 L2正则化是最常见的正则化类型
