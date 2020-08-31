@@ -9,12 +9,12 @@ ReLU（rectified linear unit）即修正线性单元。特点是没有饱和区�
 ![alt](https://github.com/feifei-1997/NN/blob/master/relu.png)
 
 - 1.1.2 Sigmoid函数
-![Sigmoid函数，函数值输出是0到1之间，通常用在二元分类的输出层中。当输入X接近无穷时，函数斜率接近0，这样会使学习速度减慢，不利于学习过程的进行。
-](https://github.com/feifei-1997/NN/blob/master/Sigmoid.png)
+Sigmoid函数，函数值输出是0到1之间，通常用在二元分类的输出层中。当输入X接近无穷时，函数斜率接近0，这样会使学习速度减慢，不利于学习过程的进行。
+![alt](https://github.com/feifei-1997/NN/blob/master/Sigmoid.png)
 
 - 1.1.3 tanh函数
-![tanh函数，将一个实数输入映射到[-1,1]范围内，激活函数平均值更接近0，可以使下一层学习更加方便。
-](https://github.com/feifei-1997/NN/blob/master/tanh.png)
+tanh函数，将一个实数输入映射到[-1,1]范围内，激活函数平均值更接近0，可以使下一层学习更加方便。
+![alt](https://github.com/feifei-1997/NN/blob/master/tanh.png)
 
 - 1.1.4 sgn函数（阶跃函数）
 ![阶跃函数，将输入值映射为输出值“0”或“1”。](https://github.com/feifei-1997/NN/blob/master/sgn.png)
@@ -57,8 +57,9 @@ L2正则化就是在代价函数后面加上一个正则项
 ![逻辑回归函数中加入正则化](https://github.com/feifei-1997/NN/blob/master/cost1.png)
    
 - Neunal network
-   
-![神经网络中加入正则化](https://github.com/feifei-1997/NN/blob/master/cost2.png)  
+
+神经网络中加入正则化 
+![alt](https://github.com/feifei-1997/NN/blob/master/cost2.png)  
       
 L2正则化是最常见的正则化类型
 ### 4.2 为何正则化可以防止过拟合
