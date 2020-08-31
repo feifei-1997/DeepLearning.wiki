@@ -5,8 +5,8 @@
 神经网络需要引入非线性元素，通过加入激活函数完成非线性运算。
 ### 1.2 几个常用的激活函数
 - 1.1.1 Relu函数
-![ReLU（rectified linear unit）即修正线性单元。特点是没有饱和区，不存在梯度消失问题。实际收敛速度较快，因为Relu没有函数斜率接近0时，减慢学习速度的效应。
-](https://github.com/feifei-1997/NN/blob/master/relu.png)
+ReLU（rectified linear unit）即修正线性单元。特点是没有饱和区，不存在梯度消失问题。实际收敛速度较快，因为Relu没有函数斜率接近0时，减慢学习速度的效应。
+![alt](https://github.com/feifei-1997/NN/blob/master/relu.png)
 
 - 1.1.2 Sigmoid函数
 ![Sigmoid函数，函数值输出是0到1之间，通常用在二元分类的输出层中。当输入X接近无穷时，函数斜率接近0，这样会使学习速度减慢，不利于学习过程的进行。
