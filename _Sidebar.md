@@ -4,3 +4,4 @@
 * [2. 参数初始化](https://github.com/feifei-1997/NN/wiki/%E5%8F%82%E6%95%B0%E5%88%9D%E5%A7%8B%E5%8C%96)
 * [3. 反向传播过程](https://github.com/feifei-1997/NN/wiki/%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD%E8%BF%87%E7%A8%8B)
 * [4. 正则化](https://github.com/feifei-1997/NN/wiki/4.%E6%AD%A3%E5%88%99%E5%8C%96)
+* [5. dropout](https://github.com/feifei-1997/NN/wiki/5.-dropout)
